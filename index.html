@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Territorio Runner Bikers (TRB)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <!-- AOS Library CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" integrity="sha512-1cK78a1o+ht2JcaW6g8OXYwqpev9+6GqOkz9xmBN9iUUhIndKtxwILGWYOSibOKjLsEdjyjZvYDq/cZwNeak0w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- =================================================================
+    Hero Section: Bilingual, video background, parallax, and CTA.
+    ================================================================== -->
+    <header class="hero" id="hero">
+        <div class="hero__video-wrapper">
+            <!--
+                Production Note: The video should be optimized for web,
+                ideally a ~15-20s loop, compressed, and served via a CDN.
+                Using a placeholder video for now.
+            -->
+            <video class="hero__video" playsinline autoplay muted loop poster="assets/images/hero-poster.jpg">
+                <!-- Placeholder video source -->
+                <source src="assets/videos/canary-islands-timelapse.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero__overlay"></div>
+
+        <nav class="hero__nav container">
+            <div class="hero__logo">TRB</div>
+            <div class="hero__lang-toggle">
+                <label for="lang-switch" class="lang-toggle__label">ES</label>
+                <input type="checkbox" id="lang-switch" class="lang-toggle__switch">
+                <label for="lang-switch" class="lang-toggle__label">EN</label>
+            </div>
+        </nav>
+
+        <div class="hero__content container">
+            <h1 class="hero__title" data-lang-es="Conquista Tu Territorio" data-lang-en="Conquer Your Territory">
+                <span class="hero__title--gradient">Conquista Tu Territorio</span>
+            </h1>
+            <p class="hero__subtitle" data-lang-es="La plataforma definitiva para atletas en Canarias. Plazas limitadas." data-lang-en="The ultimate platform for athletes in the Canary Islands. Limited spots.">
+                La plataforma definitiva para atletas en Canarias. Plazas limitadas.
+            </p>
+            <a href="#signup-form" class="hero__cta cta-button">
+                <span data-lang-es="Únete a la élite" data-lang-en="Join the Elite">Únete a la élite</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- =================================================================
+    Value Propositions Section: Three horizontal cards with icons.
+    ================================================================== -->
+    <section class="value-props" id="value-props">
+        <div class="container">
+            <div class="value-props__grid">
+                <!-- Card 1: Smart Tracking -->
+                <div class="value-card">
+                    <div class="value-card__icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.2 8.4c.5.38.8.97.8 1.6v10c0 .63-.3 1.22-.8 1.6l-6 4.5c-.5.38-1.2.38-1.7 0l-6-4.5c-.5-.38-.8-.97-.8-1.6v-10c0-.63.3-1.22.8-1.6l6-4.5c.5-.38 1.2-.38 1.7 0l6 4.5z"></path><path d="M12 22v-7.5"></path><path d="m12 14.5-6-4.5"></path><path d="m12 14.5 6-4.5"></path><path d="m6 10 6 4.5"></path><path d="m18 10-6 4.5"></path></svg>
+                    </div>
+                    <div class="value-card__content">
+                        <h3 class="value-card__title">Seguimiento Inteligente</h3>
+                        <p class="value-card__text">Métricas de rendimiento en tiempo real con IA para optimizar cada ruta y cada pedalada.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Community & Growth -->
+                <div class="value-card">
+                    <div class="value-card__icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
+                    <div class="value-card__content">
+                        <h3 class="value-card__title">Comunidad y Crecimiento</h3>
+                        <p class="value-card__text">Conecta con una red de atletas de élite, comparte tus logros y desbloquea retos exclusivos.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Exclusive Alliances -->
+                <div class="value-card">
+                    <div class="value-card__icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13a1.5 1.5 0 0 1-3 0 1.5 1.5 0 0 1 3 0Z"></path><path d="M6 13a1.5 1.5 0 0 1-3 0 1.5 1.5 0 0 1 3 0Z"></path><path d="M12 16a1.5 1.5 0 0 1-3 0 1.5 1.5 0 0 1 3 0Z"></path><path d="m10.5 11.5-2 2"></path><path d="m13.5 11.5 2 2"></path><path d="m2 14 3-3 3 3"></path><path d="M16 14v-3l-3-3-3 3v3"></path><path d="M22 14v-4a2 2 0 0 0-2-2h-1a2 2 0 0 0-2 2v1"></path><path d="M12 2v4"></path><path d="M12 12v-2"></path></svg>
+                    </div>
+                    <div class="value-card__content">
+                        <h3 class="value-card__title">Alianzas Exclusivas</h3>
+                        <p class="value-card__text">Accede a beneficios y material de marcas premium asociadas con TRB.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================
+    Island Unlock Section: Animated SVG progress map of Canary Islands.
+    ================================================================== -->
+    <section class="island-unlock" id="island-unlock">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">El Archipiélago Conectado</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">A medida que la comunidad crece, desbloqueamos rutas y eventos exclusivos en cada isla.</p>
+
+            <div class="island-unlock__map-container" data-aos="zoom-in" data-aos-delay="200">
+                <!--
+                    Production Note: This SVG should be optimized. The path for the
+                    progress line needs to be a single, continuous path. Island nodes
+                    are circles or groups that can be targeted with JS.
+                -->
+                <svg id="canary-map" viewBox="0 0 800 400">
+                    <!-- Placeholder for Canary Islands Map SVG -->
+                    <path id="progress-line" d="M100,200 C 200,100 300,300 400,200 S 600,100 700,200" stroke="rgba(255, 215, 0, 0.3)" stroke-width="5" fill="none" />
+
+                    <!-- Island Nodes -->
+                    <g class="island-node" data-island="El Hierro" data-threshold="2000" data-tooltip="La isla con alma, famosa por su sostenibilidad y sus paisajes volcánicos.">
+                        <circle cx="150" cy="250" r="15" fill="#0033A0" />
+                    </g>
+                    <g class="island-node" data-island="La Palma" data-threshold="4000" data-tooltip="La 'Isla Bonita', un paraíso para el senderismo con sus bosques de laurisilva.">
+                        <circle cx="250" cy="150" r="15" fill="#0033A0" />
+                    </g>
+                    <g class="island-node" data-island="La Gomera" data-threshold="6000" data-tooltip="Hogar del Silbo Gomero, un lenguaje silbado único en el mundo.">
+                        <circle cx="350" cy="250" r="15" fill="#0033A0" />
+                    </g>
+                    <g class="island-node" data-island="Tenerife" data-threshold="8000" data-tooltip="Dominada por el Teide, el pico más alto de España y un volcán activo.">
+                        <circle cx="450" cy="150" r="20" fill="#0033A0" />
+                    </g>
+                    <g class="island-node" data-island="Gran Canaria" data-threshold="10000" data-tooltip="Un 'continente en miniatura' por su diversidad de paisajes, desde dunas a pinares.">
+                        <circle cx="550" cy="250" r="20" fill="#0033A0" />
+                    </g>
+                    <g class="island-node" data-island="Fuerteventura" data-threshold="12000" data-tooltip="Playas infinitas de arena blanca y aguas turquesas, la meca del windsurf.">
+                        <circle cx="650" cy="150" r="15" fill="#0033A0" />
+                    </g>
+                    <g class="island-node" data-island="Lanzarote" data-threshold="15000" data-tooltip="Arte y naturaleza fusionados por César Manrique en un paisaje lunar.">
+                        <circle cx="750" cy="250" r="15" fill="#0033A0" />
+                    </g>
+                    <g class="island-node bonus-island" data-island="La Graciosa" data-threshold="15001" data-tooltip="La octava isla, un refugio de paz con calles de arena y sin asfalto.">
+                        <circle cx="780" cy="220" r="10" fill="#FFD700" />
+                    </g>
+                </svg>
+
+                <div id="map-tooltip" class="island-unlock__tooltip"></div>
+            </div>
+
+            <div class="island-unlock__progress-bar">
+                <div class="progress-bar__fill" id="progress-bar-fill"></div>
+                <span class="progress-bar__label">Miembros Actuales: <span id="current-members">0</span> / 15,000</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================
+    Tech Features Section: Grid layout with flip cards.
+    ================================================================== -->
+    <section class="tech-features" id="tech-features">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Tecnología de Vanguardia</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Diseñado para el rendimiento, la precisión y la escalabilidad.</p>
+
+            <div class="tech-features__grid">
+                <!-- Flip Card 1 -->
+                <div class="flip-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="flip-card__inner">
+                        <div class="flip-card__front">
+                            <div class="flip-card__icon"><svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17.5 4a4.9 4.9 0 0 0-4.5 3.5c-1.25-2.44-4-3.5-4-3.5A4.91 4.91 0 0 0 4.5 4C2 4 2 8.22 2 10.88 2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z"></path><path d="M12 12a2 2 0 1 0-4 0 2 2 0 0 0 4 0Z"></path></svg></div>
+                            <h3 class="flip-card__title">GPS Submétrico</h3>
+                        </div>
+                        <div class="flip-card__back">
+                            <p class="flip-card__text">"Nuestra tasa de error en rutas de maratón se redujo en un 98%, localizando a atletas con precisión de centímetros." - Caso de Estudio: Maratón de Gran Canaria</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Flip Card 2 -->
+                <div class="flip-card" data-aos="flip-left" data-aos-delay="300">
+                    <div class="flip-card__inner">
+                        <div class="flip-card__front">
+                            <div class="flip-card__icon"><svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"></path><path d="m19 9-5 5-4-4-3 3"></path></svg></div>
+                            <h3 class="flip-card__title">Análisis Predictivo</h3>
+                        </div>
+                        <div class="flip-card__back">
+                            <p class="flip-card__text">El 85% de nuestros usuarios beta mejoraron sus tiempos en 10K tras seguir las optimizaciones de ruta sugeridas por nuestra IA.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Flip Card 3 -->
+                <div class="flip-card" data-aos="flip-left" data-aos-delay="400">
+                    <div class="flip-card__inner">
+                        <div class="flip-card__front">
+                            <div class="flip-card__icon"><svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></div>
+                            <h3 class="flip-card__title">API Unificada</h3>
+                        </div>
+                        <div class="flip-card__back">
+                            <p class="flip-card__text">Integra tus wearables y apps favoritas. Compatible con más de 50 dispositivos, incluyendo Garmin, Polar, y Apple Watch.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Flip Card 4 -->
+                <div class="flip-card" data-aos="flip-left" data-aos-delay="500">
+                    <div class="flip-card__inner">
+                        <div class="flip-card__front">
+                            <div class="flip-card__icon"><svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg></div>
+                            <h3 class="flip-card__title">Red Social Deportiva</h3>
+                        </div>
+                        <div class="flip-card__back">
+                            <p class="flip-card__text">Crea equipos, compite en segmentos privados y comparte tus logros en una red construida para la motivación y el networking.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-features__demo-link" data-aos="fade-up">
+                <a href="#" id="open-tech-demo" class="link-with-arrow">
+                    Ver demo técnica
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================
+    Exclusive Offer Section: Countdown, benefits, and testimonial.
+    ================================================================== -->
+    <section class="exclusive-offer" id="exclusive-offer">
+        <div class="container">
+            <h2 class="section-title" data-lang-es="Oferta Exclusiva Fundadores" data-lang-en="Exclusive Founder's Offer" data-aos="fade-up">Oferta Exclusiva Fundadores</h2>
+            <p class="section-subtitle" data-lang-es="Conviértete en uno de los primeros en acceder. La ventana de oportunidad se cierra pronto." data-lang-en="Become one of the first to get access. The window of opportunity is closing soon." data-aos="fade-up" data-aos-delay="100">Conviértete en uno de los primeros en acceder. La ventana de oportunidad se cierra pronto.</p>
+
+            <div id="countdown" class="countdown" data-aos="zoom-in" data-aos-delay="200">
+                <div class="countdown__item">
+                    <span id="days">00</span>
+                    <span class="countdown__label" data-lang-es="Días" data-lang-en="Days">Días</span>
+                </div>
+                <div class="countdown__item">
+                    <span id="hours">00</span>
+                    <span class="countdown__label" data-lang-es="Horas" data-lang-en="Hours">Horas</span>
+                </div>
+                <div class="countdown__item">
+                    <span id="minutes">00</span>
+                    <span class="countdown__label" data-lang-es="Minutos" data-lang-en="Minutes">Minutos</span>
+                </div>
+                <div class="countdown__item">
+                    <span id="seconds">00</span>
+                    <span class="countdown__label" data-lang-es="Segundos" data-lang-en="Seconds">Segundos</span>
+                </div>
+            </div>
+
+            <div class="exclusive-offer__content" data-aos="fade-up" data-aos-delay="300">
+                <div class="exclusive-offer__benefits">
+                    <h3 data-lang-es="Beneficios de Fundador:" data-lang-en="Founder Benefits:">Beneficios de Fundador:</h3>
+                    <ul>
+                        <li data-lang-es="Acceso vitalicio a la plataforma Premium." data-lang-en="Lifetime access to the Premium platform.">Acceso vitalicio a la plataforma Premium.</li>
+                        <li data-lang-es="Kit de bienvenida de edición limitada." data-lang-en="Limited edition welcome kit.">Kit de bienvenida de edición limitada.</li>
+                        <li data-lang-es="Invitación a eventos exclusivos para fundadores." data-lang-en="Invitation to exclusive founder events.">Invitación a eventos exclusivos para fundadores.</li>
+                        <li data-lang-es="Voz y voto en futuras funcionalidades." data-lang-en="A say in future platform features.">Voz y voto en futuras funcionalidades.</li>
+                    </ul>
+                </div>
+                <div class="exclusive-offer__testimonial">
+                    <blockquote>
+                        "TRB no es solo una app, es el futuro del entrenamiento de alto rendimiento. Su enfoque en la data y la comunidad es revolucionario."
+                    </blockquote>
+                    <cite>– Inversor Principal, Sequoia Capital</cite>
+                </div>
+            </div>
+
+            <div class="exclusive-offer__logos" data-aos="fade-up" data-aos-delay="400">
+                <p data-lang-es="Con la confianza de:" data-lang-en="Trusted by:">Con la confianza de:</p>
+                <!-- Placeholder for logos -->
+                <span>VC Logo 1</span>
+                <span>Fortune 500 Logo</span>
+                <span>VC Logo 2</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================
+    Signup Form Section: Two-step wizard with validation.
+    ================================================================== -->
+    <section class="signup-form" id="signup-form">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Únete a la Élite</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Completa tu registro en dos sencillos pasos y asegura tu plaza de fundador.</p>
+
+            <div class="form-wizard" data-aos="fade-up" data-aos-delay="200">
+                <!-- Step 1: Contact Info -->
+                <div id="form-step-1" class="form-step is-active">
+                    <div class="form-group">
+                        <label for="email" class="form-label">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" class="form-input" placeholder="tu@email.com" required>
+                        <div class="form-error-message" id="email-error"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="postal-code" class="form-label">Código Postal (Prov. Canarias)</label>
+                        <input type="text" id="postal-code" name="postal-code" class="form-input" placeholder="Ej: 35001 o 38001" required pattern="^(35|38)\d{3}$">
+                        <div class="form-error-message" id="postal-code-error"></div>
+                    </div>
+                    <button id="form-next-btn" class="cta-button">Siguiente</button>
+                </div>
+
+                <!-- Step 2: Details & Review -->
+                <div id="form-step-2" class="form-step">
+                    <div class="form-group">
+                        <label for="discipline" class="form-label">Tu Disciplina Principal</label>
+                        <select id="discipline" name="discipline" class="form-input">
+                            <option value="runner">Running</option>
+                            <option value="biker">Biking</option>
+                            <option value="both">Ambas</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="level" class="form-label">Tu Nivel</label>
+                        <select id="level" name="level" class="form-input">
+                            <option value="amateur">Amateur</option>
+                            <option value="intermediate">Intermedio</option>
+                            <option value="pro">Profesional</option>
+                        </select>
+                    </div>
+                    <div class="form-review">
+                        <h4>Revisa tus datos:</h4>
+                        <p><strong>Email:</strong> <span id="review-email"></span></p>
+                        <p><strong>C.P.:</strong> <span id="review-postal-code"></span></p>
+                    </div>
+                    <div class="form-group form-group--checkbox">
+                        <input type="checkbox" id="gdpr" name="gdpr" required>
+                        <label for="gdpr">
+                            Acepto la política de privacidad y el tratamiento de mis datos.
+                            <span class="tooltip-trigger" data-tooltip="Tus datos se usarán exclusivamente para gestionar tu cuenta en TRB y no se compartirán con terceros sin tu consentimiento explícito.">[?]</span>
+                        </label>
+                    </div>
+                    <div class="form-buttons">
+                        <button id="form-back-btn" class="cta-button cta-button--secondary">Atrás</button>
+                        <button type="submit" id="form-submit-btn" class="cta-button">Confirmar Registro</button>
+                    </div>
+                </div>
+
+                <!-- Success Message -->
+                <div id="form-success" class="form-success-message">
+                    <h3>¡Registro completado!</h3>
+                    <p>Gracias por unirte a Territorio Runner Bikers. Recibirás un email de confirmación en breve.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================
+    Footer Section
+    ================================================================== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__column footer__column--about" data-aos="fade-up" data-aos-delay="100">
+                    <h4 class="footer__title">Territorio Runner Bikers</h4>
+                    <p>La plataforma definitiva para atletas de resistencia en las Islas Canarias. Conecta, compite y conquista.</p>
+                    <p>&copy; 2024 TRB. Todos los derechos reservados.</p>
+                </div>
+                <div class="footer__column footer__column--contact" data-aos="fade-up" data-aos-delay="200">
+                    <h4 class="footer__title">Contacto</h4>
+                    <p>General: <a href="mailto:hola@trb.com">hola@trb.com</a></p>
+                    <p>Prensa: <a href="mailto:prensa@trb.com">prensa@trb.com</a></p>
+                    <button id="open-gdpr-modal" class="footer__link">Política de Privacidad</button>
+                </div>
+                <div class="footer__column footer__column--social" data-aos="fade-up" data-aos-delay="300">
+                    <h4 class="footer__title">Síguenos</h4>
+                    <div class="social-icons">
+                        <!-- Placeholder for social icons -->
+                        <a href="#" class="social-icon">IG</a>
+                        <a href="#" class="social-icon">FB</a>
+                        <a href="#" class="social-icon">TW</a>
+                        <a href="#" class="social-icon">ST</a>
+                    </div>
+                </div>
+                <div class="footer__column footer__column--map" data-aos="fade-up" data-aos-delay="400">
+                    <!--
+                        Production Note: To remove the "For development purposes only"
+                        message, a Google Maps API key is required. The map can be
+                        custom-styled using the Google Maps Platform styling wizard.
+                    -->
+                    <iframe
+                        class="footer__map"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d225356.8836371744!2d-15.54762175!3d28.0282061!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xc40950e91f0788d%3A0xac549169033845c4!2sGran%20Canaria!5e0!3m2!1ses!2ses!4v1678886400000"
+                        width="100%"
+                        height="200"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =================================================================
+    Modals
+    ================================================================== -->
+    <!-- Tech Demo Modal -->
+    <div id="tech-demo-modal" class="modal">
+        <div class="modal__content">
+            <button id="close-tech-demo" class="modal__close-btn">&times;</button>
+            <div class="modal__video-wrapper">
+                <!--
+                    Production Note: Use a high-performance video player
+                    like Plyr.io or Video.js for better controls and
+                    cross-browser compatibility.
+                -->
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- GDPR Modal -->
+    <div id="gdpr-modal" class="modal">
+        <div class="modal__content modal__content--text">
+            <button id="close-gdpr-modal" class="modal__close-btn">&times;</button>
+            <h3>Política de Privacidad</h3>
+            <p>En Territorio Runner Bikers (TRB), nos comprometemos a proteger tu privacidad. Esta política de privacidad explica cómo recopilamos, usamos, divulgamos y salvaguardamos tu información cuando visitas nuestro sitio web...</p>
+            <h4>Recopilación de tu información</h4>
+            <p>Podemos recopilar información sobre ti de varias maneras. La información que podemos recopilar en el Sitio incluye datos personales, como tu nombre, dirección de correo electrónico, código postal, y datos de uso...</p>
+            <h4>Uso de tu información</h4>
+            <p>Tener información precisa sobre ti nos permite ofrecerte una experiencia fluida, eficiente y personalizada. Específicamente, podemos usar la información recopilada sobre ti a través del Sitio para...</p>
+            <p><em>(Este es un texto de marcador de posición. Una política de privacidad completa y legalmente compatible debe ser redactada por un profesional.)</em></p>
+        </div>
+    </div>
+
+    <!-- AOS Library JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" integrity="sha512-A7AYk1fGKX6S2SsDnzMZhS+ZfpxppLCvJQomGhnA6hhcbgU8 நபிHNVZN3DzBgcpnC7nYD" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>
